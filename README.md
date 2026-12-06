@@ -45,9 +45,9 @@
 
 ## What it does
 
-- **Download by tags** - include and exclude tags, pick ratings (safe / questionable / explicit) and file types (images, GIFs, videos).
+- **Download by tags** - add include and exclude tags as coloured tag pills (artist, character, copyright, ...) that you remove with one click. Names with spaces just work: `illyasviel von einzbern` becomes `illyasviel_von_einzbern`. Pick ratings (safe / questionable / explicit) and file types (images, GIFs, videos).
 - **Tag suggestions as you type**, straight from the site and coloured by type (artist, character, copyright, ...). Renamed tags are followed automatically.
-- **Live post count** - see how many posts match before you start, and **Estimate size** to see how many new files and how much disk space.
+- **Live post count** - see how many posts match before you start, and **Estimate size** to see how many new files and how much disk space (checked file by file for up to 200 files). Downloading *everything* asks you to confirm first.
 - **Download your favorites** from any supported site - or every post from saved pages / lists of links.
 - **All tags saved with every file** - including tag types - so you can search your collection later, for example with **BooruBrowser**.
 - **Organised folders** - one library folder with a sub-folder per theme, artist or character. Files already in a folder are skipped.
@@ -59,8 +59,7 @@
 - **Built-in safety filter** - content involving minors is always blocked and cannot be turned off.
 
 <p align="center">
-  <img src="docs/images/search-light.png" width="49%" alt="Light theme">
-  <img src="docs/images/help.png" width="49%" alt="Help page">
+  <img src="docs/images/help.png" width="820" alt="Built-in help and troubleshooting">
 </p>
 
 ---
@@ -116,13 +115,13 @@ This happens with programs downloaded from the internet that aren't from a big c
 
 ## Your first download
 
-1. **Pick your library folder** - one main folder where everything goes (*Library &rarr; Change...*).
+1. **Your library folder** - BooruFetcher comes with a `Library` folder next to the program and uses it straight away. Want it somewhere else? *Library &rarr; Change...* - you can browse, search, or type / paste any path.
 2. **Make a folder for this download** with **+ New folder** and select it in **Save into** (or save straight into the library folder).
-3. **Choose a site** and type your **include tags** - suggestions appear as you type. Add **exclude tags** for things you don't want.
+3. **Choose a site**, type an **include tag** and press **Enter** - it shows up as a coloured tag (click its **x** to remove it, double-click to edit it). Suggestions appear as you type. Add **exclude tags** the same way.
 4. Tick the **ratings** and **file types** you want. The number on the right shows how many posts match.
-5. Set **How many** (`0` = keep going until there's nothing new left) and press **Start download**.
+5. Set **How many** (`0` = everything that matches - BooruFetcher asks you to confirm when that's more than 50 posts) and press **Start download**.
 
-Tip: press **Estimate size** first to see how many new files you'd get and roughly how much space they need.
+Tip: press **Estimate size** first to see how many new files you'd get and how much space they need. With **How many** up to 200, every file is checked, so the size is exact.
 
 ---
 
@@ -145,7 +144,7 @@ Most sites work without an account. You add accounts on the **Accounts** page an
 > Your API keys are stored only on your PC, in `BooruFetcher.settings.json` next to the program. Don't share that file or screenshots with **Show API keys** turned on.
 
 <p align="center">
-  <img src="docs/images/accounts.png" width="700" alt="Accounts page">
+  <img src="docs/images/accounts.png" width="700" alt="Accounts - the quickstart guide explains what each site needs">
 </p>
 
 ---
@@ -168,7 +167,7 @@ The helper only reads your favorites pages and saves a list of numbers - nothing
 ## Where your files go
 
 ```
-Your library folder\
+Library\                               <- comes with BooruFetcher (or any folder you choose)
 +-- Artist A\                         <- a folder you made with "+ New folder"
 |   +-- rule34_19536559.png           <- site_postnumber.extension
 |   +-- danbooru_12594025.jpg
@@ -188,10 +187,6 @@ Your library folder\
 BooruFetcher checks for updates every time it starts. The button at the bottom of the sidebar shows **Up to date** - or **Update to vX.X** when a new version is out. Click it and BooruFetcher downloads the update, replaces its program files and restarts.
 
 **Your settings, accounts and downloads are always kept.**
-
-<p align="center">
-  <img src="docs/images/update.png" width="260" alt="Update button">
-</p>
 
 You can also update by hand: download the newest zip from [Releases](https://github.com/badraccoon404/BooruFetcher/releases) and extract it over your old folder.
 
