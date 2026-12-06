@@ -51,7 +51,7 @@
 - **Download your favorites** from any supported site - or every post from saved pages / lists of links.
 - **All tags saved with every file** - including tag types - so you can search your collection later, for example with **BooruBrowser**.
 - **Organised folders** - one library folder with a sub-folder per theme, artist or character. Files already in a folder are skipped.
-- **Blacklists** for all sites and per site, with `*` wildcards.
+- **Blacklists** for all sites and per site, with the same coloured tags and `*` wildcards.
 - **Original quality** by default, or smaller versions to save space.
 - **Gentle on the sites** - waits between downloads and slows down by itself when a site asks it to.
 - **Repair tags** - fills in missing tag info and tag types for files you already have.

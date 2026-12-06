@@ -1,7 +1,7 @@
 # Changelog
 
 ## v2.10
-- Tags are now shown as coloured tag pills (artist, character, copyright, general, meta) in the include and exclude boxes - click the x to remove one, double-click to edit it.
+- Tags are now shown as coloured tag pills (artist, character, copyright, general, meta) in the include, exclude and blacklist boxes - click the x to remove one, double-click to edit it.
 - Names with spaces work: `illyasviel von einzbern` becomes `illyasviel_von_einzbern`. Tags the site doesn't know get a dashed outline.
 - The number of matching posts is bigger and easier to read.
 - 'How many' = 0 asks for confirmation when more than 50 posts match.
